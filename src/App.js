@@ -13,6 +13,7 @@ import Services from "./Services";
 import Skills from "./Skills";
 import LoaderText from "./LoaderText";
 import BackgroundVideo from "./BackgroundVideo";
+import TechText from "./TechText"
 
 
 function Navbar() {
@@ -243,6 +244,14 @@ function Projects() {
       technologies: ["HTML", "CSS", "BOOTSTRAP", "PHP", "ANTIGRAVITY"],
       image: "../images/mid-land.jpg",
       link: "https://midlandsfoodandpackaginglimited.com/",
+    },
+    {
+      number: "05",
+      title: "Agri Parts India",
+      description: "Manufacturer and Exporter Tractor, Combine & Agricultural Parts",
+      technologies: ["CHATGPT", "ANTIGRAVITY", "PHP"],
+      image: "../images/ga.jpg",
+      link: "https://agripartsindia.com/",
     },
   ];
 
@@ -550,7 +559,33 @@ function Footer() {
         </div>
       </div>
       <div className="watermark">
-        <h3 className="stroke fs-280 text-lowercase text-900 mb-0 lh-1">Chirayu</h3>
+        {/* <h3 className="stroke fs-280 text-lowercase text-900 mb-0 lh-1">Chirayu</h3> */}
+        <div className="text-white flex items-center justify-center">
+
+          <div className="w-screen h-[480px] relative">
+            <TechText
+              text="CHIRAYU"
+              fontWeight={700}
+              fontSize={280}
+              reveal="letter"
+              dashLength={4}
+              dashGap={2}
+              specks={20}
+              intro="assemble"
+              introDuration={2}
+              clickKick={true}
+              guides={false}
+              selection={true}
+              labels={true}
+              draggable={true}
+              bounce={0.4}
+              sweep={true}
+              color="#ffffff"
+              accentColor="#a3ff68"
+            />
+          </div>
+
+        </div>
       </div>
     </footer>
   );
